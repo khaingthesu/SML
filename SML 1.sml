@@ -1,7 +1,4 @@
-﻿3;
-3+2;
-
-1.0;
+fun f(x,y) = x*x+y+1.5;
 
 fun double(x) = x*2.0;
 double (3.0);
